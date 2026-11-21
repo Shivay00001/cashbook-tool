@@ -1,5 +1,7 @@
 # Cashbook Tool
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Daily cash receipts/payments ledger with a running balance. Enter the opening balance and your entries (date, receipt/payment, amount, particulars) — the tool sorts by date and shows receipts, payments and the closing balance.
 
 ## Run
